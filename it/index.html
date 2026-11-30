@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
   <title>Hemla Collection: oggetti per la casa in lino, gesso, noce e argilla</title>
   <meta name="description" content="Oggetti tranquilli per la casa in lino, gesso, noce e argilla, realizzati in piccole serie.">
   <link rel="canonical" href="https://hemlacollection.com/it/">
@@ -30,43 +31,91 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="../css/site.css">
+  <script src="../js/menu.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Vai al contenuto</a>
   <header class="site-header">
     <a class="home" href="../it/"><img src="../brand/logo/hemla-wordmark.svg" width="129" height="34" alt="Hemla Collection, home page"></a>
-    <nav class="lang" aria-label="Lingua">
-      <ul><li><a href="../" lang="en" hreflang="en"><span class="label">EN</span><span class="visually-hidden"> English</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span class="label">FR</span><span class="visually-hidden"> Français</span></a></li><li><a href="../de/" lang="de" hreflang="de"><span class="label">DE</span><span class="visually-hidden"> Deutsch</span></a></li><li><a href="../it/" lang="it" hreflang="it" aria-current="page"><span class="label">IT</span><span class="visually-hidden"> Italiano</span></a></li></ul>
-    </nav>
+    <button class="menu-btn label" type="button" aria-expanded="false" aria-controls="site-nav" data-open="Menu" data-close="Chiudi">Menu</button>
+    <div class="nav-wrap" id="site-nav">
+      <nav class="main-nav" aria-label="Principale"><ul><li><a href="../it/collections/">Collezioni</a></li><li><a href="../it/materials/">Materiali</a></li><li><a href="../it/studio/">Laboratorio</a></li></ul></nav>
+      <nav class="lang" aria-label="Lingua"><ul><li><a href="../" lang="en" hreflang="en"><span class="label">EN</span><span class="visually-hidden"> English</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span class="label">FR</span><span class="visually-hidden"> Français</span></a></li><li><a href="../de/" lang="de" hreflang="de"><span class="label">DE</span><span class="visually-hidden"> Deutsch</span></a></li><li><a href="../it/" lang="it" hreflang="it" aria-current="page"><span class="label">IT</span><span class="visually-hidden"> Italiano</span></a></li></ul></nav>
+    </div>
   </header>
-  <main id="main" class="split">
-    <div class="split-photo">
-      <!-- Photo slot. Intended photo: a still life of the four materials on a walnut bench against a lime-plaster wall,
-         folded linen and a hand-thrown clay vessel with a few dried stems, warm morning side light, long soft shadow.
-         Replace with <img src="../images/..." width="..." height="..." alt="..."> (see README). -->
+  <main id="main">
+    <section class="band-tight stack" style="padding-top:var(--space-7)">
+      <h1 class="display-xl">Oggetti per la casa in lino, gesso, noce e argilla.</h1>
+      <p class="lead">Realizzati in piccole serie.</p>
+    </section>
+    <div class="photo photo-wide">
+      <!-- Photo slot. Intended photo: the four materials together on a walnut bench against a plaster wall, folded linen and a clay vessel with dried stems, warm morning side light, long soft shadow.
+           Replace the svg and the tag with <img src="../images/..." width="..." height="..." alt="..."> (see README). -->
       <svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-        <rect width="400" height="440" fill="#efe7da"/>
-        <polygon points="0,0 230,0 60,440 0,440" fill="#b8aa98" opacity=".28"/>
-        <rect y="330" width="400" height="110" fill="#b8aa98" opacity=".55"/>
-        <polygon points="205,350 285,350 400,410 400,440 330,440" fill="#4d3219" opacity=".14"/>
-        <g fill="none" stroke="#4d3219" stroke-width="1.4" opacity=".6"><path d="M245 262 Q 225 180 205 112"/><path d="M245 262 Q 236 170 227 87"/><path d="M245 262 Q 248 175 251 102"/><path d="M245 262 Q 258 190 271 122"/></g>
-        <path d="M222 262 h46 q4 18 22 40 q14 22 4 46 h-98 q-10 -24 4 -46 q18 -22 22 -40 z" fill="#b8aa98"/>
-        <path d="M245 262 h23 q4 18 22 40 q14 22 4 46 h-49 z" fill="#4d3219" opacity=".18"/>
-        <rect x="90" y="310" width="96" height="20" fill="#efe7ca"/><rect x="90" y="310" width="96" height="4" fill="#b8aa98" opacity=".6"/>
+        <rect class="ps-ground" width="400" height="440"/>
+        <polygon class="ps-light" points="0,0 230,0 60,440 0,440"/>
+        <rect class="ps-floor" y="330" width="400" height="110"/>
+        <polygon class="ps-shadow" points="205,350 285,350 400,410 400,440 330,440"/>
+        <path class="ps-stem" d="M245 262 Q 225 180 205 112 M245 262 Q 236 170 227 87 M245 262 Q 248 175 251 102 M245 262 Q 258 190 271 122"/>
+        <path class="ps-vessel" d="M222 262 h46 q4 18 22 40 q14 22 4 46 h-98 q-10 -24 4 -46 q18 -22 22 -40 z"/>
+        <path class="ps-vessel-shade" d="M245 262 h23 q4 18 22 40 q14 22 4 46 h-49 z"/>
+        <rect class="ps-cloth" x="90" y="310" width="96" height="20"/>
       </svg>
       <span class="slot-tag label">Photo slot</span>
     </div>
-    <div class="split-block tone-olive on-dark">
-      <h1>Oggetti per la casa in lino, gesso, noce e argilla.</h1>
-      <p>Realizzati in piccole serie. Il nostro sito arriverà presto.</p>
-      <div class="contact">
-        <span class="label">Scriveteci</span>
-        <a href="mailto:thea@curiouscapital.ch">thea@curiouscapital.ch</a>
-      </div>
+    <section class="split" aria-labelledby="h-coll">
+      <div class="photo ">
+      <!-- Photo slot. Intended photo: a walnut piece from Collection 03 standing against a plaster wall.
+           Replace the svg and the tag with <img src="../images/..." width="..." height="..." alt="..."> (see README). -->
+      <svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <rect class="ps-ground" width="400" height="440"/>
+        <polygon class="ps-light" points="0,0 230,0 60,440 0,440"/>
+        <rect class="ps-floor" y="330" width="400" height="110"/>
+        <polygon class="ps-shadow" points="205,350 285,350 400,410 400,440 330,440"/>
+        <path class="ps-stem" d="M245 262 Q 225 180 205 112 M245 262 Q 236 170 227 87 M245 262 Q 248 175 251 102 M245 262 Q 258 190 271 122"/>
+        <path class="ps-vessel" d="M222 262 h46 q4 18 22 40 q14 22 4 46 h-98 q-10 -24 4 -46 q18 -22 22 -40 z"/>
+        <path class="ps-vessel-shade" d="M245 262 h23 q4 18 22 40 q14 22 4 46 h-49 z"/>
+        <rect class="ps-cloth" x="90" y="310" width="96" height="20"/>
+      </svg>
+      <span class="slot-tag label">Photo slot</span>
     </div>
+      <div class="split-block tone-olive on-dark">
+        <span class="label">Collezione 03</span>
+        <h2 class="title" id="h-coll">Noce & gesso</h2>
+        <p>Noce e gesso, uno accanto all’altro.</p>
+        <a class="btn" href="../it/collections/walnut-and-plaster.html">Vedi la collezione</a>
+      </div>
+    </section>
+    <section class="band stack" aria-labelledby="h-mat">
+      <h2 class="display-l" id="h-mat">Quattro materiali.</h2>
+      <ul class="swatches"><li><a href="../it/materials/#linen"><span class="chip sw-linen"></span><span>Lino</span></a></li><li><a href="../it/materials/#plaster"><span class="chip sw-plaster"></span><span>Gesso</span></a></li><li><a href="../it/materials/#walnut"><span class="chip sw-walnut"></span><span>Noce</span></a></li><li><a href="../it/materials/#clay"><span class="chip sw-clay"></span><span>Argilla</span></a></li></ul>
+    </section>
+    <section class="split reverse" aria-labelledby="h-studio">
+      <div class="photo ">
+      <!-- Photo slot. Intended photo: hands at the workbench, close, with tools and offcuts in soft side light.
+           Replace the svg and the tag with <img src="../images/..." width="..." height="..." alt="..."> (see README). -->
+      <svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <rect class="ps-ground" width="400" height="440"/>
+        <polygon class="ps-light" points="0,0 230,0 60,440 0,440"/>
+        <rect class="ps-floor" y="330" width="400" height="110"/>
+        <polygon class="ps-shadow" points="205,350 285,350 400,410 400,440 330,440"/>
+        <path class="ps-stem" d="M245 262 Q 225 180 205 112 M245 262 Q 236 170 227 87 M245 262 Q 248 175 251 102 M245 262 Q 258 190 271 122"/>
+        <path class="ps-vessel" d="M222 262 h46 q4 18 22 40 q14 22 4 46 h-98 q-10 -24 4 -46 q18 -22 22 -40 z"/>
+        <path class="ps-vessel-shade" d="M245 262 h23 q4 18 22 40 q14 22 4 46 h-49 z"/>
+        <rect class="ps-cloth" x="90" y="310" width="96" height="20"/>
+      </svg>
+      <span class="slot-tag label">Photo slot</span>
+    </div>
+      <div class="split-block tone-chocolate on-dark">
+        <h2 class="title" id="h-studio">Il laboratorio</h2>
+        <p>Ogni pezzo è realizzato in una piccola serie. <span class="tbc">[TO CONFIRM: who makes Hemla, in one sentence]</span></p>
+        <a class="btn" href="../it/studio/">Scopri il laboratorio</a>
+      </div>
+    </section>
   </main>
   <footer class="site-footer on-dark">
     <img src="../brand/logo/hemla-h-mark-mono-light.svg" width="35" height="44" alt="">
+    <nav aria-label="Principale"><ul><li><a href="../it/collections/">Collezioni</a></li><li><a href="../it/materials/">Materiali</a></li><li><a href="../it/studio/">Laboratorio</a></li></ul></nav>
     <div class="meta">
       <p><a href="mailto:thea@curiouscapital.ch">thea@curiouscapital.ch</a></p>
       <p>© 2026 Hemla Collection</p>
