@@ -1,0 +1,383 @@
+{
+  "common": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "close": "Chiudi",
+    "home_alt": "Hemla Collection, home",
+    "nav_main": "Principale",
+    "nav_lang": "Lingua",
+    "nav_footer": "Piè di pagina",
+    "nav": {
+      "home": "Home",
+      "homes": "Case",
+      "destinations": "Destinazioni",
+      "experiences": "Esperienze",
+      "companies": "Aziende",
+      "owners": "Proprietari",
+      "contact": "Contatti",
+      "about": "Chi siamo",
+      "faq": "FAQ",
+      "privacy": "Privacy",
+      "imprint": "Note legali"
+    },
+    "tagline": "Case per ritrovarsi. Soggiorni organizzati.",
+    "photo_slot": "Spazio foto",
+    "mail_subject": "Richiesta",
+    "mail_subject_companies": "Richiesta: soggiorno di team",
+    "mail_subject_owners": "Richiesta: la mia casa",
+    "mail_body": "Date:\nNumero di ospiti:\nDestinazione o casa:\nOccasione:\n"
+  },
+
+  "cta": {
+    "title": "Organizzare un soggiorno.",
+    "text": "Diteci le vostre date, il vostro gruppo e cosa vi piacerebbe fare.",
+    "button": "Invia una richiesta"
+  },
+
+  "promises": {
+    "label": "Le nostre promesse",
+    "title": "Quattro promesse.",
+    "items": [
+      {"title": "Insieme", "text": "Una casa, una tavola, un gruppo."},
+      {"title": "Preparato", "text": "Tutto è organizzato prima del vostro arrivo."},
+      {"title": "Calma", "text": "Un design curato e un servizio che resta discreto."},
+      {"title": "Onestà", "text": "Informazioni chiare e prezzi equi, per ospiti e proprietari."}
+    ]
+  },
+
+  "home": {
+    "title": "Hemla Collection: case per ritrovarsi, soggiorni organizzati",
+    "description": "Case private eccezionali e servizi di destinazione completi, perché famiglie, amici e aziende possano semplicemente godersi lo stare insieme.",
+    "hero": {
+      "label": "Hemla Collection",
+      "h1": "Case per ritrovarsi. Soggiorni organizzati.",
+      "lead": "Hemla Collection riunisce case private eccezionali e servizi di destinazione completi. Troviamo la casa giusta per il vostro gruppo e organizziamo tutto il resto, dall'arrivo alla partenza, perché famiglie, amici e aziende possano semplicemente godersi lo stare insieme."
+    },
+    "homes": {
+      "label": "Le nostre case",
+      "title": "Una casa, un gruppo.",
+      "text": "Le case Hemla sono case private e tenute selezionate con cura, in destinazioni bellissime. Ognuna è affittata a un solo gruppo alla volta, pensata per stare insieme e preparata con lo stesso standard prima di ogni arrivo.",
+      "link": "Vedere le case"
+    },
+    "services": {
+      "label": "Servizi di destinazione",
+      "title": "Tutto intorno al soggiorno.",
+      "intro": "Poiché conosciamo ogni destinazione, possiamo organizzare tutto ciò di cui il vostro soggiorno ha bisogno, tra cui:",
+      "link": "Esperienze",
+      "items": [
+        {"title": "Arrivo e trasporti", "text": "Transfer dall'aeroporto, autisti e spostamenti locali."},
+        {"title": "Attività", "text": "Sci, escursioni, degustazioni di vino, visite guidate e avventure all'aria aperta."},
+        {"title": "Cucina e cene", "text": "Chef privati, cene con catering e prenotazioni al ristorante."},
+        {"title": "Soggiorni di gruppo e aziendali", "text": "Ritiri di team, offsite, riunioni e viaggi incentive."},
+        {"title": "Feste", "text": "Compleanni, riunioni di famiglia, anniversari ed eventi privati."}
+      ]
+    },
+    "companies": {
+      "label": "Per le aziende",
+      "title": "Ritiri e offsite.",
+      "text": "Hemla è un partner di destinazione completo per i team. Offriamo la casa, lo spazio per le riunioni, il programma e la logistica in un unico posto, con un solo referente.",
+      "link": "Per le aziende"
+    },
+    "owners": {
+      "label": "Per i proprietari",
+      "title": "La vostra casa, in buone mani.",
+      "text": "Lavoriamo con proprietari di case e tenute eccezionali. La proprietà resta vostra, così come il tempo che vi trascorrete.",
+      "link": "Per i proprietari"
+    }
+  },
+
+  "homes": {
+    "title": "Case · Hemla Collection",
+    "description": "Case private e tenute selezionate con cura, ognuna affittata a un solo gruppo alla volta.",
+    "hero": {
+      "label": "Le nostre case",
+      "h1": "Case private e tenute.",
+      "lead": "Le case Hemla sono case private e tenute selezionate con cura, in destinazioni bellissime. Ognuna è affittata a un solo gruppo alla volta, pensata per stare insieme e preparata con lo stesso standard prima di ogni arrivo."
+    },
+    "list": {
+      "label": "Case",
+      "title": "La collezione."
+    },
+    "card": {
+      "label": "[TO CONFIRM: destinazione]",
+      "title": "Casa esempio",
+      "text": "[TO CONFIRM: una riga sulla casa]"
+    }
+  },
+
+  "home_example": {
+    "title": "Casa esempio · Hemla Collection",
+    "description": "Una casa Hemla: la casa, i suoi ambienti e tutto ciò che possiamo organizzare intorno a un soggiorno.",
+    "hero": {
+      "label": "Casa",
+      "h1": "Casa esempio.",
+      "lead": "[TO CONFIRM: due frasi sulla casa, il suo contesto e la sua luce.]"
+    },
+    "facts": {
+      "title": "La casa in breve.",
+      "items": [
+        {"term": "Destinazione", "value": "[TO CONFIRM]"},
+        {"term": "Ospiti", "value": "[TO CONFIRM]"},
+        {"term": "Camere", "value": "[TO CONFIRM]"},
+        {"term": "Bagni", "value": "[TO CONFIRM]"}
+      ]
+    },
+    "house": {
+      "label": "La casa",
+      "title": "Ambienti e spazi.",
+      "text": [
+        "[TO CONFIRM: gli ambienti principali, dove il gruppo si ritrova, la cucina e gli spazi esterni.]",
+        "Affittata a un solo gruppo alla volta e preparata con lo stesso standard prima di ogni arrivo."
+      ]
+    },
+    "arranged": {
+      "label": "Organizzato per voi",
+      "title": "Intorno al soggiorno.",
+      "text": "Il nostro team locale si occupa del resto: transfer, attività, cene, eventi e ogni dettaglio.",
+      "link": "Esperienze"
+    },
+    "cta": {
+      "title": "Chiedere di questa casa.",
+      "text": "Diteci le vostre date, il vostro gruppo e cosa vi piacerebbe fare.",
+      "button": "Invia una richiesta"
+    }
+  },
+
+  "destinations": {
+    "title": "Destinazioni · Hemla Collection",
+    "description": "I luoghi in cui Hemla ha case e un team locale.",
+    "hero": {
+      "label": "Destinazioni",
+      "h1": "Luoghi che conosciamo.",
+      "lead": "Poiché conosciamo ogni destinazione, possiamo organizzare tutto ciò di cui il vostro soggiorno ha bisogno."
+    },
+    "list": {
+      "label": "Destinazioni",
+      "title": "Dove siamo."
+    },
+    "card": {
+      "label": "[TO CONFIRM: paese]",
+      "title": "Destinazione esempio",
+      "text": "[TO CONFIRM: una riga sul luogo]"
+    }
+  },
+
+  "destination_example": {
+    "title": "Destinazione esempio · Hemla Collection",
+    "description": "Una destinazione Hemla: il luogo, le sue case e ciò che possiamo organizzare.",
+    "hero": {
+      "label": "Destinazione",
+      "h1": "Destinazione esempio.",
+      "lead": "[TO CONFIRM: due frasi sul luogo, il paesaggio e le stagioni.]"
+    },
+    "place": {
+      "label": "Il luogo",
+      "title": "Paesaggio e stagioni.",
+      "text": ["[TO CONFIRM: com'è il luogo durante l'anno e per cosa è conosciuto.]"]
+    },
+    "homes": {
+      "label": "Case qui",
+      "title": "Dove soggiornare."
+    },
+    "arrange": {
+      "label": "Servizi di destinazione",
+      "title": "Cosa possiamo organizzare qui.",
+      "text": ["[TO CONFIRM: le attività, la ristorazione e i servizi disponibili in questa destinazione.]"]
+    },
+    "getting_there": {
+      "title": "Come arrivare.",
+      "items": [
+        {"term": "Aeroporto più vicino", "value": "[TO CONFIRM]"},
+        {"term": "Durata del transfer", "value": "[TO CONFIRM]"},
+        {"term": "Stagioni migliori", "value": "[TO CONFIRM]"}
+      ]
+    }
+  },
+
+  "experiences": {
+    "title": "Esperienze · Hemla Collection",
+    "description": "Transfer, attività, chef privati, ritiri di team e feste, organizzati intorno al vostro soggiorno.",
+    "hero": {
+      "label": "Servizi di destinazione",
+      "h1": "Tutto intorno al soggiorno.",
+      "lead": "Poiché conosciamo ogni destinazione, possiamo organizzare tutto ciò di cui il vostro soggiorno ha bisogno."
+    },
+    "items": [
+      {"label": "Arrivo e trasporti", "title": "Dall'aeroporto alla porta.", "text": "Transfer dall'aeroporto, autisti e spostamenti locali."},
+      {"label": "Attività", "title": "Neve, sentieri e vigne.", "text": "Sci, escursioni, degustazioni di vino, visite guidate e avventure all'aria aperta."},
+      {"label": "Cucina e cene", "title": "Uno chef a tavola.", "text": "Chef privati, cene con catering e prenotazioni al ristorante."},
+      {"label": "Soggiorni di gruppo e aziendali", "title": "Team, insieme.", "text": "Ritiri di team, offsite, riunioni e viaggi incentive.", "link": "Per le aziende"},
+      {"label": "Feste", "title": "Compleanni e riunioni di famiglia.", "text": "Compleanni, riunioni di famiglia, anniversari ed eventi privati."}
+    ]
+  },
+
+  "companies": {
+    "title": "Per le aziende · Hemla Collection",
+    "description": "Ritiri di team, offsite, riunioni e viaggi incentive: la casa, lo spazio per le riunioni, il programma e la logistica, con un solo referente.",
+    "hero": {
+      "label": "Per le aziende",
+      "h1": "Team, insieme.",
+      "lead": "Hemla è un partner di destinazione completo per i team. Offriamo la casa, lo spazio per le riunioni, il programma e la logistica in un unico posto, con un solo referente."
+    },
+    "included": {
+      "label": "In un unico posto",
+      "title": "Un partner, un referente.",
+      "items": [
+        {"title": "La casa", "text": "Una casa privata per tutto il team, affittata solo al vostro gruppo."},
+        {"title": "Lo spazio per le riunioni", "text": "Spazio per riunirsi, lavorare e pensare insieme."},
+        {"title": "Il programma", "text": "Attività, cene e tempo libero intorno alla vostra agenda."},
+        {"title": "La logistica", "text": "Transfer, orari e ogni dettaglio."}
+      ]
+    },
+    "occasions": {
+      "label": "Occasioni",
+      "title": "Perché i team vengono.",
+      "items": [
+        {"title": "Ritiri di team", "text": "Tempo lontano per pianificare, riflettere e ritrovarsi."},
+        {"title": "Offsite", "text": "Giornate di strategia lontano dall'ufficio."},
+        {"title": "Riunioni", "text": "Riunioni del consiglio e della direzione in privato."},
+        {"title": "Viaggi incentive", "text": "Un soggiorno per ringraziare un team."}
+      ]
+    },
+    "cta": {
+      "title": "Organizzare un soggiorno di team.",
+      "text": "Diteci le vostre date, le dimensioni del team e lo scopo del soggiorno.",
+      "button": "Invia una richiesta"
+    }
+  },
+
+  "owners": {
+    "title": "Per i proprietari · Hemla Collection",
+    "description": "Per i proprietari di case e tenute eccezionali: la proprietà e il vostro tempo restano vostri, noi ci occupiamo del resto.",
+    "hero": {
+      "label": "Per i proprietari",
+      "h1": "La vostra casa, in buone mani.",
+      "lead": "Lavoriamo con proprietari di case e tenute eccezionali. La proprietà resta vostra, così come il tempo che vi trascorrete. Ci occupiamo di design, ospiti, prezzi, manutenzione e partner locali, e vi inviamo resoconti chiari e regolari."
+    },
+    "keep": {
+      "label": "Cosa resta vostro",
+      "title": "La proprietà e il vostro tempo.",
+      "text": ["La casa resta vostra, così come le settimane che vi trascorrete."]
+    },
+    "care": {
+      "label": "Di cosa ci occupiamo",
+      "title": "Il resto.",
+      "items": [
+        {"title": "Design", "text": "Ambienti preparati per i gruppi secondo lo standard Hemla."},
+        {"title": "Ospiti", "text": "Richieste, arrivi e tutto durante il soggiorno."},
+        {"title": "Prezzi", "text": "Tariffe e disponibilità durante l'anno."},
+        {"title": "Manutenzione", "text": "Preparazione prima di ogni arrivo e cura tra un soggiorno e l'altro."},
+        {"title": "Partner locali", "text": "Chef, autisti, guide e fornitori."},
+        {"title": "Resoconti", "text": "Resoconti chiari e regolari."}
+      ]
+    },
+    "cta": {
+      "title": "Raccontateci la vostra casa.",
+      "text": "Dove si trova, quante persone ospita e quando la usate voi.",
+      "button": "Scriveteci"
+    }
+  },
+
+  "about": {
+    "title": "Chi siamo · Hemla Collection",
+    "description": "Hemla viene dalle parole scandinave hem (casa) e samla (riunire): case private e servizi di destinazione in uno.",
+    "hero": {
+      "label": "Chi siamo",
+      "h1": "Hem e samla.",
+      "lead": "Il nome Hemla viene dalle parole scandinave hem (casa) e samla (riunire)."
+    },
+    "both": {
+      "label": "Casa e destinazione",
+      "title": "Entrambi, in uno.",
+      "text": [
+        "La maggior parte delle aziende di viaggio offre il luogo dove stare oppure l'esperienza. Hemla offre entrambi.",
+        "Le nostre case vi danno lo spazio e la privacy di una casa vostra. Il nostro team locale si occupa del resto: transfer, attività, cene, eventi e ogni dettaglio."
+      ]
+    }
+  },
+
+  "faq": {
+    "title": "FAQ · Hemla Collection",
+    "description": "Domande sulle case Hemla, i servizi di destinazione, i soggiorni di team e le richieste.",
+    "hero": {
+      "label": "FAQ",
+      "h1": "Domande.",
+      "lead": ""
+    },
+    "items": [
+      {"q": "Che cos'è Hemla Collection?", "a": "Hemla Collection riunisce case private eccezionali e servizi di destinazione completi. Troviamo la casa giusta per il vostro gruppo e organizziamo tutto il resto, dall'arrivo alla partenza."},
+      {"q": "Condividiamo la casa con altri ospiti?", "a": "No. Ogni casa è affittata a un solo gruppo alla volta."},
+      {"q": "Cosa potete organizzare oltre alla casa?", "a": "Transfer, attività, cene, eventi e ogni dettaglio. Trovate esempi in Esperienze."},
+      {"q": "Lavorate con le aziende?", "a": "Sì. Offriamo la casa, lo spazio per le riunioni, il programma e la logistica in un unico posto, con un solo referente."},
+      {"q": "Quanti ospiti può accogliere una casa?", "a": "[TO CONFIRM: dipende dalla casa; la pagina di ogni casa lo indicherà.]"},
+      {"q": "Come funzionano prenotazione e pagamento?", "a": "[TO CONFIRM: passaggi di prenotazione, acconto e condizioni di pagamento.]"},
+      {"q": "Quali sono le condizioni di cancellazione?", "a": "[TO CONFIRM: condizioni di cancellazione.]"},
+      {"q": "Come faccio una richiesta?", "a": "Via e-mail. Indicateci le date, il numero di ospiti, la destinazione o la casa e l'occasione."},
+      {"q": "Ho una casa. Può entrare in Hemla?", "a": "Lavoriamo con proprietari di case e tenute eccezionali. Scriveteci della vostra casa."}
+    ]
+  },
+
+  "contact": {
+    "title": "Contatti · Hemla Collection",
+    "description": "Richieste per le case Hemla, i servizi di destinazione e i soggiorni di team, via e-mail.",
+    "hero": {
+      "label": "Contatti",
+      "h1": "Scriveteci.",
+      "lead": "Le richieste si fanno via e-mail."
+    },
+    "email_label": "E-mail",
+    "include": {
+      "label": "Utile da indicare",
+      "items": ["Date", "Numero di ospiti", "Destinazione o casa", "Occasione"]
+    },
+    "button": "Scrivere un'e-mail"
+  },
+
+  "privacy": {
+    "title": "Privacy · Hemla Collection",
+    "description": "Come questo sito tratta i dati personali.",
+    "hero": {
+      "label": "Privacy",
+      "h1": "Privacy.",
+      "lead": ""
+    },
+    "github_privacy_text": "l'informativa sulla privacy di GitHub",
+    "github_privacy_url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "sections": [
+      {"title": "Questo sito", "text": ["Questo sito non usa cookie, strumenti di analisi o tracciamento. I suoi caratteri sono serviti da questo sito, non da terzi."]},
+      {"title": "Hosting", "text": ["Il sito è ospitato su GitHub Pages. Quando una pagina viene richiesta, GitHub può trattare dati tecnici come il vostro indirizzo IP. Vedere {github_privacy}."]},
+      {"title": "E-mail", "text": ["[TO CONFIRM: come vengono usate le e-mail di richiesta, la base giuridica e per quanto tempo vengono conservate.]"]},
+      {"title": "Titolare", "text": ["[TO CONFIRM: nome e indirizzo della società.]", "{email}"]},
+      {"title": "I vostri diritti", "text": ["[TO CONFIRM: i vostri diritti secondo la legge sulla protezione dei dati applicabile, da verificare con un consulente.]"]}
+    ]
+  },
+
+  "imprint": {
+    "title": "Note legali · Hemla Collection",
+    "description": "Informazioni legali su Hemla Collection.",
+    "hero": {
+      "label": "Note legali",
+      "h1": "Note legali.",
+      "lead": ""
+    },
+    "facts": {
+      "title": "Hemla Collection.",
+      "items": [
+        {"term": "Società", "value": "[TO CONFIRM: ragione sociale e forma giuridica]"},
+        {"term": "Indirizzo", "value": "[TO CONFIRM]"},
+        {"term": "Registro", "value": "[TO CONFIRM: registro e numero]"},
+        {"term": "Partita IVA", "value": "[TO CONFIRM]"},
+        {"term": "Responsabile dei contenuti", "value": "[TO CONFIRM]"}
+      ]
+    },
+    "email_term": "E-mail"
+  },
+
+  "notfound": {
+    "title": "Pagina non trovata · Hemla Collection",
+    "description": "Questa pagina non è stata trovata.",
+    "h1": "Pagina non trovata.",
+    "text": "Questa pagina non è stata trovata.",
+    "link": "Vai alla home"
+  }
+}

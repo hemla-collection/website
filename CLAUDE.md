@@ -11,7 +11,7 @@
 
 - Few words, concrete nouns. Titles name a thing, a place or a material.
 - Sentence case, except labels and buttons, which are uppercase.
-- Don't invent facts: no prices, products, stockists, opening hours or testimonials.
+- Don't invent facts: no prices, homes, destinations, partners, opening hours or testimonials. Use [TO CONFIRM: ...] instead.
 
 ## Language
 
@@ -19,7 +19,9 @@
 
 ## Code
 
-- Plain HTML and CSS, no framework and no build step. Vanilla JS only where needed.
+- Plain HTML and CSS, no framework. Vanilla JS only where needed.
+- Wording lives in `content/<lang>.json`; layouts in `tools/build.py`. Run `python3 tools/build.py` and commit the output. Never hand-edit generated HTML.
+- Fonts are self-hosted in `fonts/`; no third-party requests.
 - One stylesheet, `css/site.css`. Use the custom properties; no raw colour values in HTML.
 - Relative paths only (`css/site.css`, `../css/site.css`), never root-absolute.
 - Semantic HTML: one `h1` per page, a skip link, visible focus, `prefers-reduced-motion` respected.

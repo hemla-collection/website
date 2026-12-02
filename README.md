@@ -1,65 +1,79 @@
 # Hemla Collection website
 
-The website for Hemla Collection: quiet homewares in linen, plaster, walnut and clay, made in small runs. It is served by GitHub Pages from the `main` branch at [hemlacollection.com](https://hemlacollection.com).
+The website for Hemla Collection: private homes and destination services. It is served by GitHub Pages from the `main` branch at [hemlacollection.com](https://hemlacollection.com).
 
-The site is in English, French, German and Italian: Home, Collections, Collection 03 · Walnut & plaster, Materials and Studio in each language, plus a 404 page. Plain HTML and CSS, no build step: GitHub Pages serves the files as they are.
+The site is in English, French, German and Italian. Plain HTML and CSS: GitHub Pages serves the files as they are. A small Python script writes those files from the wording in `content/`.
+
+## Pages
+
+Each exists in all four languages (English at the root, then `fr/`, `de/`, `it/`):
+
+```
+index.html                    Home
+homes/                        Homes overview
+homes/example-home/           Template for one home
+destinations/                 Destinations overview
+destinations/example/         Template for one destination
+experiences/                  Destination services
+companies/                    For companies
+owners/                       For owners
+about/  faq/  contact/
+privacy/  imprint/
+404.html                      Not-found page (all four languages)
+sitemap.xml  robots.txt
+```
 
 ## Folder structure
 
 ```
-index.html            Home (English, the default language)
-collections/          Collections overview and one page per collection
-materials/            Linen, plaster, walnut and clay, with anchors (#linen, #plaster, #walnut, #clay)
-studio/               Who makes Hemla, how, and the contact email
-fr/ de/ it/           The same pages in French, German and Italian
-404.html              Not-found page, served by GitHub Pages for any missing path
-css/site.css          The one stylesheet; every brand token is a CSS custom property on :root
+content/en.json ...   All wording, one file per language (same keys in each)
+content/contact-email.txt   The contact address shown on the site (one line)
+tools/build.py        Writes every page, 404.html, sitemap.xml and robots.txt
+css/site.css          The one stylesheet; every brand token is a CSS custom property
 js/menu.js            The mobile menu toggle (the only script)
-brand/design-system/  Linen & Clay design system (linen-and-clay.md) and tokens.json
+fonts/                Self-hosted Cormorant Garamond and Jost (SIL Open Font License)
+brand/design-system/  Linen & Clay design system and tokens.json
 brand/logo/           Final logo files. Use them as they are
 images/               Photography, once it exists (see below)
-favicon.svg           Favicon; favicon-32.png and apple-touch-icon.png are rendered from it
-og-image.png          Social preview image (1200 × 630)
 CNAME                 Custom domain for GitHub Pages
-.nojekyll             Tells GitHub Pages to serve the files without Jekyll
 ```
 
-All links and asset paths are relative (`css/site.css`, `../css/site.css`), so the site also works at `hemla-collection.github.io/website/`. The 404 page sets its own base path because GitHub Pages serves it at whatever URL was missing.
+## Changing text
+
+1. Edit the wording in `content/en.json`, and the same key in `fr.json`, `de.json` and `it.json`.
+2. Run `python3 tools/build.py` from the repository folder (Python 3, nothing to install).
+3. Commit both the JSON and the regenerated HTML.
+
+Don't edit the generated `.html` files by hand: the next build overwrites them. Page layouts live in `tools/build.py`.
+
+## Adding a home or destination
+
+Copy the example: add a page id and path to `PAGES` in `tools/build.py`, a page function like `page_home_example`, a card on the overview page, and the wording in all four JSON files. Then build.
 
 ## Preview locally
-
-From the repository folder:
 
 ```bash
 python3 -m http.server
 ```
 
-Then open http://localhost:8000. The 404 page is at http://localhost:8000/404.html.
+Then open http://localhost:8000.
 
 ## Replacing a photo slot with a real photo
 
-Pages show drawn placeholders marked "Photo slot". An HTML comment inside each one describes the photo that belongs there.
+Pages show drawn placeholders marked "Photo slot". An HTML comment inside each one describes the photo that belongs there (the list is `PHOTOS` in `tools/build.py`).
 
-1. Export the photo as WebP (and a JPG fallback if you like), about 1600px on the long side, under 300 KB.
-2. Put it in `images/`, named for what it shows, e.g. `images/materials-still-life.webp`.
-3. Replace the `<svg>` and the `<span class="slot-tag">` inside that `.photo` element with:
-
-   ```html
-   <img src="images/materials-still-life.webp" width="1600" height="1760"
-        alt="Folded linen and a clay vessel on a walnut bench" loading="eager">
-   ```
-
-   Adjust the `../` prefix to the page's depth (for example `../../images/...` on `fr/materials/`). Use the photo's real width and height, and write the alt text in that page's language.
-4. Do the same on all four language versions of the page.
+1. Export the photo as WebP, about 1600px on the long side, under 300 KB, and put it in `images/`.
+2. In `tools/build.py`, have that slot render `<img src="images/..." width="..." height="..." alt="...">` instead of the drawn placeholder, with the alt text taken from the content files so each language gets its own.
+3. Build and check all four languages.
 
 ## Text still to confirm
 
-Lines that need real information show on the page as *[TO CONFIRM: …]*. Find them all with:
+Lines that need real information show on the page as *[TO CONFIRM: …]*. Find them with:
 
 ```bash
-grep -rn "TO CONFIRM" --include=*.html .
+grep -rn "TO CONFIRM" content/
 ```
 
 ## Languages
 
-Each language is a full copy of the page with `lang` set, `hreflang` links between them, and a language switch in the header. When adding a page, add it in all four languages.
+Every page has `lang` set, `hreflang` links between the four versions, and a language switch in the header. When adding a page, add it in all four languages.

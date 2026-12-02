@@ -39,7 +39,7 @@ Two typefaces in total:
 - **Body: Jost**, light (300), at 13–15px with line height 1.75. A clean geometric sans for text, labels and buttons.
 - **Labels:** Jost 500, 11px, uppercase, tracked +0.24em.
 
-Both load from Google Fonts: `https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap`.
+Both are self-hosted in `fonts/` (WOFF2, latin subset, SIL Open Font License) and declared with `@font-face` at the top of `css/site.css`: Cormorant Garamond 300, 400 and 300 italic; Jost 300, 400 and 500. No third-party font service is used.
 
 Scale: `numeral` 220 · `display-xl` 112 · `display-l` 72 · `title` 40 · `title-italic` 28 · `body` 15 · `body-small` 13 · `label` 11. Use one `display-xl` per page. Below 600px wide, scale display sizes to about 55%.
 
@@ -84,4 +84,4 @@ None is defined. Prefer words and labels to icons. If one is ever needed, use a 
 | `Label` | Uppercase tracked sans label |
 | `Button` | Quiet outline (default) or the terracotta accent, once per view |
 
-Patterns read the tokens in `tokens.json` as CSS custom properties (`var(--linen)`, `var(--space-6)`, …). Load the two Google Fonts above.
+Patterns read the tokens in `tokens.json` as CSS custom properties (`var(--linen)`, `var(--space-6)`, …). Use the self-hosted fonts above.
